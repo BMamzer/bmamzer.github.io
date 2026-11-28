@@ -3,13 +3,34 @@
     "apps": [],
     "details": [
       {
-        "appIDs": ["3PT8E63VVF.bartmamzer.powerhaven.game"],
+        "appIDs": [
+          "3PT8E63VVF.bartmamzer.powerhaven.game"
+        ],
         "components": [
-          { "/": "/powerhaven/build*", "comment": "build codes" },
-          { "/": "/powerhaven/go*", "comment": "show-off card links and Gauntlet challenges" }
+          {
+            "/": "/powerhaven/build*",
+            "comment": "build codes"
+          },
+          {
+            "/": "/powerhaven/go*",
+            "comment": "show-off card links and Gauntlet challenges"
+          },
+          {
+            "/": "/powerhaven/gift*",
+            "comment": "Outfit Gifts"
+          },
+          {
+            "/": "/powerhaven/join*",
+            "comment": "co-op party links"
+          }
         ],
         "appID": "3PT8E63VVF.bartmamzer.powerhaven.game",
-        "paths": ["/powerhaven/build*", "/powerhaven/go*"]
+        "paths": [
+          "/powerhaven/build*",
+          "/powerhaven/go*",
+          "/powerhaven/gift*",
+          "/powerhaven/join*"
+        ]
       }
     ]
   }
