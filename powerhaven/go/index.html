@@ -8,9 +8,9 @@
   <meta name="robots" content="noindex" />
   <!-- The show-off cards' links land here (docs/social-currency.md 5.2): ?c=<card> is the campaign tag (Play's utm_campaign,
        the App Store's ct), ?g=<day>&t=<tier>&n=<name> a Gauntlet challenge (the name checked against the game's name words in
-       ../build/data.js), ?c=blueprint&n=<name>#<code> a haven blueprint (the layout after the #, which never reaches the server;
-       an installed game opens the link itself). Phones go on to their store; nothing about the player is
-       in the link. -->
+       ../build/data.js), ?c=blueprint&n=<name>#<code> a haven blueprint (the layout after the #, which never reaches the server)
+       or its short form ?c=blueprint&n=<name>&b=<id> (the game's co-op server keeps the layout under the id); an installed
+       game opens the link itself. Phones go on to their store; nothing about the player is in the link. -->
   <style>
     :root { --bg: #24166a; --panel: #3b2aa0; --text: #ffffff; --muted: #c8bff5; --yellow: #ffcf2b; --edge: #c27c00; }
     * { box-sizing: border-box; }
@@ -52,7 +52,7 @@
     var day = parseInt(q.get('g') || '', 10), tier = parseInt(q.get('t') || '', 10);
     var challenge = day > 0 && tier > 0 && tier <= 1000;
     // a haven blueprint: the game opens these links itself; without it, say what it is before the store
-    var blueprint = card === 'blueprint' && location.hash.length > 8;
+    var blueprint = card === 'blueprint' && (location.hash.length > 8 || /^[0-9A-Za-z]{8}$/.test(q.get('b') || ''));
     if (blueprint) {
       var bwho = 'A friend', bname = q.get('n') || '', bwords = (window.PH_BUILD_DATA || {}).nameWords, bm = /^([A-Z][a-z]+)([A-Z][a-z]+)(\d{2})$/.exec(bname);
       if (bm && bwords && bwords.adjectives.indexOf(bm[1]) >= 0 && bwords.nouns.indexOf(bm[2]) >= 0) bwho = bname;
