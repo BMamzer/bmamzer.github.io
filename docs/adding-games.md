@@ -54,6 +54,7 @@ This repo is public: never put an unreleased game in `games.json`, in `assets/` 
 | `originalDeveloper` | ports only | The studio that made the original game. Setting it marks the game as a port everywhere on the site |
 | `credits` | no | Credit line, e.g. "Original game by Silver Lemur Games. Mobile port by Bart Mamzer." |
 | `website` | no | The game's own page, e.g. `/powerlust/` |
+| `wiki` | no | The game's player wiki, e.g. `/powerlust/wiki/`. The game's page links it next to the official page |
 | `community` | no | Discord invite for the game's players, e.g. `https://discord.gg/...`. The game's page shows a "Join the community on Discord" button. Casual and idle games use the website invite from `studio.community`; Powerlust has its own server and none here |
 | `accent` | yes | Hex colour picked from the art (the import script suggests one; adjust by eye) |
 | `featured` | no | `false` moves an older game to the quieter "Earlier games" area |

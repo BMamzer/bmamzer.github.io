@@ -534,6 +534,7 @@ function renderCodex(game) {
 
   const sideLinks = [
     game.website && `<a href="${esc(game.website)}">Official ${esc(game.title)} page</a>`,
+    game.wiki && `<a href="${esc(game.wiki)}">${esc(game.title)} Wiki</a>`,
   ].filter(Boolean).join('');
 
   const plate = m.trailer

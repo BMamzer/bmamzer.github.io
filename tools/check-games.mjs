@@ -62,7 +62,7 @@ for (const [i, g] of (data.games || []).entries()) {
   if ('community' in g) need(/^https:\/\//.test(g.community || ''), 'community must be an https invite link, e.g. https://discord.gg/...');
   // Privacy policies are linked from the store listings only, never from the site.
   need(!g.privacy, 'remove "privacy": the site does not link privacy policies (the stores do)');
-  for (const local of [g.website].filter(u => u && u.startsWith('/'))) {
+  for (const local of [g.website, g.wiki].filter(u => u && u.startsWith('/'))) {
     const path = join(ROOT, local);
     need(existsSync(path) || existsSync(join(path, 'index.html')) || existsSync(`${path}.html`), `page not found: ${local}`);
   }
