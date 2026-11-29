@@ -86,6 +86,83 @@
   },
   "games": [
     {
+      "id": "medieval-kingdom",
+      "title": "Medieval Kingdom Strategy Game",
+      "tagline": "Build your castle, raise an army and conquer the realm.",
+      "summary": "A medieval strategy game in a bright, blocky world: grow a wooden fort into a stone and gold castle, train knights, archers and griffin riders, and take the strongholds of rival lords one by one.",
+      "description": [
+        "Medieval Kingdom Strategy Game is a castle builder and strategy game in a bright, blocky 3D world. You decide where every building stands. Gold mines and farms keep producing while you're away, and your builders turn wooden palisades into stone, marble and gold. Guard it all with archer towers, ballistae, trebuchets, wizard towers, walls and hidden spike traps, because your layout decides every battle.",
+        "Train swordsmen, archers, shieldbearers, sappers who blow walls apart, knights, battle mages, priestesses who heal, siege catapults and griffin riders who fly over the walls. Call your Champion from the Hall of Heroes, cast Fireball, Healing Light, War Drums and Frost Nova, and choose where your troops go in.",
+        "March across the realm from the green hills of Greenvale through Stonemarch and Frostpeak to the Dread King's citadel in the Ashlands: 40 strongholds, and every land ends at its ruler's castle. Raid rival castles for gold and food, watch sieges on your own castle live and rain arrow volleys on the attackers, and after dark hold your walls through the Night Watch. It plays offline, in 16 languages."
+      ],
+      "features": [
+        "You place every building, and your layout decides the battles",
+        "9 kinds of troops, a Champion and 4 spells",
+        "40 strongholds in 4 lands, each land with a ruler to defeat",
+        "Raids, live sieges on your castle and the Night Watch",
+        "Seasons, War Chests, relics and weekly realm events",
+        "Plays offline, in 16 languages",
+        "Free to play · contains ads · in-app purchases"
+      ],
+      "genres": [
+        "Strategy",
+        "Castle builder",
+        "Base building"
+      ],
+      "released": "2026-11-29",
+      "platforms": [
+        "android"
+      ],
+      "stores": [
+        {
+          "type": "googleplay",
+          "url": "https://play.google.com/store/apps/details?id=bartmamzer.medieval.kingdom.strategy.game"
+        }
+      ],
+      "community": "https://discord.gg/Wb5eNeXVhd",
+      "badge": "Plays offline",
+      "accent": "#2ea2fc",
+      "featured": true,
+      "media": {
+        "hero": "/assets/games/medieval-kingdom/hero.webp",
+        "cover": "/assets/games/medieval-kingdom/cover.webp",
+        "poster": "/assets/games/medieval-kingdom/poster.webp",
+        "icon": "/assets/games/medieval-kingdom/icon.webp",
+        "screenshots": [
+          {
+            "src": "/assets/games/medieval-kingdom/shots/01.webp",
+            "w": 1080,
+            "h": 1920
+          },
+          {
+            "src": "/assets/games/medieval-kingdom/shots/02.webp",
+            "w": 1080,
+            "h": 1920
+          },
+          {
+            "src": "/assets/games/medieval-kingdom/shots/03.webp",
+            "w": 1080,
+            "h": 1920
+          },
+          {
+            "src": "/assets/games/medieval-kingdom/shots/04.webp",
+            "w": 1080,
+            "h": 1920
+          },
+          {
+            "src": "/assets/games/medieval-kingdom/shots/05.webp",
+            "w": 1080,
+            "h": 1920
+          },
+          {
+            "src": "/assets/games/medieval-kingdom/shots/06.webp",
+            "w": 1080,
+            "h": 1920
+          }
+        ]
+      }
+    },
+    {
       "id": "bean-barista",
       "title": "Bean Barista",
       "subtitle": "Cafe Simulator",

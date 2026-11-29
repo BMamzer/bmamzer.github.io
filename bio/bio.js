@@ -91,6 +91,18 @@
       googleplay: 'bartmamzer.bean.barista.coffee.cafe.game',
       appstore: '6825800536',
     },
+    {
+      // Google Play only (since 2026-11-29): no App Store link, and no word about iPhone or iPad, until that version is
+      // live; no web or CrazyGames link (the web build is a private playtest). Always the full store title: "Medieval
+      // Kingdom" alone sits inside other developers' game names. A different game from Medieval War Castle Defense.
+      id: 'medieval-kingdom',
+      accounts: ['main', 'fun'],
+      name: 'Medieval Kingdom Strategy Game',
+      credit: 'I made this',
+      line: 'A castle builder: grow a wooden fort into a stone and gold castle, raise an army and take the strongholds of rival lords one by one.',
+      icon: '/bio/medieval-kingdom.webp',
+      googleplay: 'bartmamzer.medieval.kingdom.strategy.game',
+    },
   ];
 
   const STORES = {
