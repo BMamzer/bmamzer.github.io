@@ -48,7 +48,7 @@
 <body>
 <main>
   <h1>Powerhaven Privacy Policy</h1>
-  <p class="updated">Last updated: November 4, 2026</p>
+  <p class="updated">Last updated: November 29, 2026</p>
 
   <p>Powerhaven ("the game") is an action RPG made by Bartłomiej Mamzer, an independent developer ("I", "me"). This policy explains what the Powerhaven game for Android and iOS collects, why, and what you can do about it. Contact: <a href="mailto:bartlomiejmamzergames@gmail.com">bartlomiejmamzergames@gmail.com</a>.</p>
 
@@ -61,6 +61,7 @@
       <li>Gameplay statistics are sent only if you are old enough to agree and you say yes. They carry a random ID the game makes (and on iPhone and iPad, the device ID Apple gives my apps), never your name, your account or an advertising ID. You can change your answer at any time in Settings.</li>
       <li>Purchases are handled by Google Play or the App Store; I never see your payment details.</li>
       <li>Your progress can be saved to Google Play Games or Apple Game Center so you can continue on another device, and your heroes' deepest rift tiers appear on the game's leaderboards there.</li>
+      <li>Co-op, friends, Outfit Gifts, mentor seals, the Hall of Legends and short haven links use a small server I run. It knows you by a random player ID and the name the game made for you. There is no chat and no free text.</li>
     </ul>
   </section>
 
@@ -76,27 +77,53 @@
   <p>Gem packs are bought through Google Play or the Apple App Store, which process the payment under their own privacy policies (<a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>). The game receives a transaction number for each purchase and keeps it in your save so a purchase is granted exactly once.</p>
 
   <h2>4. Cloud save and leaderboards</h2>
-  <p>If you are signed in to Google Play Games (Android) or Game Center (iOS), your game progress is saved there so you can continue on another device. The save holds your progress (heroes, levels, items, currencies, play time, the generated player name shown in the game, and purchase transaction numbers). It is stored by Google or Apple under their policies; I do not run my own servers.</p>
+  <p>If you are signed in to Google Play Games (Android) or Game Center (iOS), your game progress is saved there so you can continue on another device. The save holds your progress (heroes, levels, items, currencies, play time, the generated player name shown in the game, and purchase transaction numbers). It is stored by Google or Apple under their policies, not on my server.</p>
   <p>While you are signed in, each hero's deepest cleared rift tier (overall and in each biome) is also posted to the game's leaderboards on Google Play Games or Game Center, where other players see it next to your Play Games or Game Center name and picture. Google and Apple run the leaderboards under their policies; who sees your profile is set in their settings.</p>
 
-  <h2>5. Children</h2>
-  <p>Powerhaven is meant for players aged 13 and over. Players who say they are younger, or below the age of digital consent in their country, can still play, but the game sends no statistics for them.</p>
+  <h2 id="co-op">5. Co-op, friends and gifts</h2>
+  <p>Co-op and the features built on it (friends, Outfit Gifts, mentor seals, the Hall of Legends and short links to shared havens) use a small server I run on Cloudflare (Cloudflare, Inc. hosts it and handles your IP address to deliver its traffic; see <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>). You make no account: the game makes a random player ID from your save, and a random secret that proves to the server that the ID is yours. While you are in the haven the game checks in with the server about once a minute, so friends can find you and see that you are online. There is no chat and no free text anywhere: names are made by the game, and the quick lines in a party rift (HELLO!, FOLLOW ME!, HELP!, WELL PLAYED!) are fixed.</p>
+  <p>What the server keeps:</p>
+  <ul>
+    <li><strong>You:</strong> the random player ID, a one-way scrambled (hashed) copy of your secret, your friend code, the generated name and tag shown in the game, your current hero and level, the party you are in, and when you were last online. Friends see your name, hero, level, whether you are online and the party they can join.</li>
+    <li><strong>Friends and invites:</strong> who added whom by friend code (you are friends only once both add each other) and party invites, which expire after 10 minutes.</li>
+    <li><strong>Play Games and Game Center friends:</strong> while you are signed in, your Google Play Games or Game Center player ID, so your friends there who play can find you. When you tap FIND FRIENDS, the game asks Google or Apple for your friends list (they ask for your permission first) and sends your friends' player IDs to the server only to see which of them play; those IDs are not stored.</li>
+    <li><strong>Outfit Gifts:</strong> each gift code, who sent it, the outfit suggested, whether the sender lets the new player add them as a friend, when it was made and when it expires, who claimed it and when, and the two steps the sender's reward depends on (a first rift together, and whether the new player kept playing). When you claim a gift the game also sends how old your save is (gifts are for new players); it is checked, not stored. On Android, if you installed the game from a gift link, the game reads the gift code from Google Play's install referrer.</li>
+    <li><strong>Mentor seals:</strong> when a new player beats their first boss in a party, their player ID, the friends' player IDs and the party code; and when an experienced player carries a new player through it, both player IDs, the party code and the date. This counts the seals mentors earn.</li>
+    <li><strong>The Hall of Legends:</strong> for each season and hero, the deepest rift tier you cleared on your own, when you reached it, your generated name and the look a statue would wear (outfit, victory pose and weapon looks); and, to catch impossible climbs, each hero's deepest tier ever, its rifts cleared and when they last grew. When a season ends, each hero's top 10 enter that season's Hall: every player sees their generated names, tiers and looks, and each hero's first place stands as a gold statue in every player's haven. Player IDs are never shown. A player struck from the Hall for cheating stays on a list of struck player IDs.</li>
+    <li><strong>Shared havens:</strong> when you share a haven blueprint as a short link, the layout is kept under the link's ID with the player ID of whoever first stored it. Anyone with the link can open it.</li>
+    <li><strong>Integrity checks:</strong> to keep modified copies of the game out of parties, gifts, mentor seals and the Hall, the game asks Google Play Integrity (Android) or Apple App Attest (iOS) to confirm it is a genuine copy on a genuine device, and the server checks the answer. It keeps whether a Hall score was confirmed, on iPhone and iPad the key App Attest made for the game on your device, and for up to 7 days a log line per check (passed or failed, without your player ID). Google and Apple handle these checks under their own policies.</li>
+    <li><strong>Limits:</strong> requests per player per minute are counted to stop scripts; gift claims per IP address per minute are counted in memory only and never stored.</li>
+  </ul>
+  <p>In a party, the other players' phones receive your player ID, generated name, hero, its look and level, and what you do in the rift, through Photon, a game networking service of Exit Games GmbH and Exit Games Inc. Photon handles your IP address to connect you; the party's server region is picked on the leader's phone from its time zone. See <a href="https://www.photonengine.com/terms/privacyandcookiepolicy">Photon's privacy policy</a>.</p>
+  <p>All of this is used only to run these features (app functionality) and to keep them fair and free of abuse (fraud prevention and security). It is not sold, not shared for advertising and not used to track you.</p>
+  <p>How long it is kept:</p>
+  <ul>
+    <li>Gift codes: 13 months after their last change. Mentor seal records: 13 months after they were made.</li>
+    <li>Hall of Legends scores: 13 months after that season's Hall was made; climb records: 13 months after they last grew. A season's Hall itself (each hero's top 10: names, tiers and looks, with their player IDs so the game can show you your own place) is kept for good as the record of that season.</li>
+    <li>Shared havens: a year after the link was last shared or opened.</li>
+    <li>Invites: 10 minutes. Integrity log lines: up to 7 days.</li>
+    <li>Your player record, friends and Play Games or Game Center ID: until you ask me to delete them (section 7).</li>
+  </ul>
 
-  <h2 id="deleting-data">6. Keeping and deleting data</h2>
+  <h2>6. Children</h2>
+  <p>Powerhaven is meant for players aged 13 and over. Players who say they are younger, or below the age of digital consent in their country, can still play, but the game sends no statistics for them. They can play co-op with friends, appear in the Hall of Legends and claim an Outfit Gift (only random IDs and generated names, no chat or free text), but they cannot send gifts.</p>
+
+  <h2 id="deleting-data">7. Keeping and deleting data</h2>
   <ul>
     <li>Everything stored on your device is deleted when you uninstall the game.</li>
     <li>Cloud saves can be deleted in the Google Play Games app (settings, delete data) or through Game Center and iCloud settings on iOS. Leaderboard scores belong to your Play Games profile or Game Center account and are managed in their settings.</li>
     <li>To delete statistics already sent, email <a href="mailto:bartlomiejmamzergames@gmail.com">bartlomiejmamzergames@gmail.com</a> with the Statistics ID shown in Settings (tap it to copy it), and I will ask GameAnalytics to erase them.</li>
+    <li>To delete what the co-op server keeps about you, email <a href="mailto:bartlomiejmamzergames@gmail.com">bartlomiejmamzergames@gmail.com</a> with your friend code (shown on the CO-OP screen, tap COPY). I will delete your player record, your friends and your Play Games or Game Center ID, and delete or strip your player ID from the other records, including any place you hold in a Hall of Legends. Everything else there is deleted on the schedule in section 5.</li>
   </ul>
 
-  <h2>7. Legal bases and your rights</h2>
-  <p>If you are in the EEA, the UK or Switzerland: gameplay statistics are sent only with your consent, which you can withdraw at any time in Settings. Purchases and cloud saves are processed to provide what you asked for.</p>
-  <p>Depending on where you live, you may have the right to access, correct or delete your personal data, to object to or restrict its processing, and to complain to your local data protection authority. For statistics, send your Statistics ID as described above. For data held by Google, Apple or GameAnalytics, you can also contact them directly.</p>
+  <h2>8. Legal bases and your rights</h2>
+  <p>If you are in the EEA, the UK or Switzerland: gameplay statistics are sent only with your consent, which you can withdraw at any time in Settings. Purchases, cloud saves and the co-op server's features are processed to provide what you asked for; the integrity checks, limits and the Hall of Legends' cheat checks rest on my legitimate interest in keeping the game fair and safe from abuse.</p>
+  <p>Depending on where you live, you may have the right to access, correct or delete your personal data, to object to or restrict its processing, and to complain to your local data protection authority. For statistics, send your Statistics ID as described above; for the co-op server, your friend code. For data held by Google, Apple, GameAnalytics or Exit Games (Photon), you can also contact them directly.</p>
 
-  <h2>8. Changes to this policy</h2>
+  <h2>9. Changes to this policy</h2>
   <p>I will update this page when the game changes what it collects, and change the date at the top.</p>
 
-  <h2>9. Contact</h2>
+  <h2>10. Contact</h2>
   <p>Questions about this policy or your data: <a href="mailto:bartlomiejmamzergames@gmail.com">bartlomiejmamzergames@gmail.com</a>.</p>
 
   <footer>
