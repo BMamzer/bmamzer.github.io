@@ -103,6 +103,19 @@
       icon: '/bio/medieval-kingdom.webp',
       googleplay: 'bartmamzer.medieval.kingdom.strategy.game',
     },
+    {
+      // Google Play and the App Store (both since 2026-12-03); no web or CrazyGames link (the web build is a private
+      // playtest). Always the full store title: a search for "Taco Shop" alone finds other developers' games. Never
+      // "Bean Burrito" (the shop in the story), and a different game from Bean Barista.
+      id: 'taco-shop',
+      accounts: ['main', 'fun'],
+      name: 'Cozy Cooking Games: Taco Shop',
+      credit: 'I made this',
+      line: "A cozy cooking game where a little bean builds burritos, tacos and nachos to order and turns his grandpa's food cart into the busiest taco shop in town.",
+      icon: '/bio/taco-shop.webp',
+      googleplay: 'bartmamzer.cozy.cooking.taco.shop.game',
+      appstore: '6836789551',
+    },
   ];
 
   const STORES = {

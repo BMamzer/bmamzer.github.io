@@ -1146,6 +1146,94 @@
         "trailer": "/assets/games/zerdian-wars/trailer.mp4"
       },
       "unavailable": "No longer on Google Play"
+    },
+    {
+      "id": "taco-shop",
+      "title": "Cozy Cooking Games: Taco Shop",
+      "tagline": "Cook burritos, tacos and nachos to order for a town of beans.",
+      "summary": "A cozy cooking game where Pinto, a little bean, builds every burrito, taco and plate of nachos by hand and turns Grandpa Frijol's food cart into the busiest taco shop in town.",
+      "description": [
+        "Cozy Cooking Games: Taco Shop is a time management restaurant game in a bright cartoon world where everyone is a bean. You are Pinto, the pinto bean who takes over Grandpa Frijol's food cart. You build every order by hand: tap the bins for rice, beans, cheese, salsa and guac, pull the chicken or steak off the grill when its ring turns green, swipe up to roll the burrito or fold the tacos, then serve. Perfect orders build a combo, and the combo raises the tips.",
+        "A service day takes a couple of minutes. Between days you run the shop: learn new recipes, upgrade the kitchen, hire a bean crew and decorate with papel picado, a star piñata and a neon burrito. Open four places, each with its own kitchen, dishes, regulars and music: the family cart, The Cantina, a Beach Shack with fish and shrimp tacos, and a Night Market with al pastor and birria.",
+        "Serve 25 regulars with their own quirks and stories, from Grandma Lima and her catering orders to Rojo, who wants everything hotter, and The Critic, who tips only for perfect plates. Rush days, fiestas and special days like Mariachi Night and the Surf Contest keep the days different, and after the Night Market the franchise takes you to six new towns. It plays offline, in 16 languages."
+      ],
+      "features": [
+        "Build every order by hand: burritos, tacos, nachos and more",
+        "Short service days, then grow the shop between them",
+        "4 places to cook, each with its own kitchen, dishes and music",
+        "25 bean regulars with their own stories",
+        "A bean crew, kitchen upgrades, decor, hats and landmarks",
+        "Rush days, fiestas, special days and a franchise of 6 towns",
+        "Plays offline, in 16 languages",
+        "Free to play · contains ads · in-app purchases"
+      ],
+      "genres": [
+        "Cooking",
+        "Time management",
+        "Casual"
+      ],
+      "released": "2026-12-03",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "stores": [
+        {
+          "type": "googleplay",
+          "url": "https://play.google.com/store/apps/details?id=bartmamzer.cozy.cooking.taco.shop.game"
+        },
+        {
+          "type": "appstore",
+          "url": "https://apps.apple.com/app/id6836789551"
+        }
+      ],
+      "community": "https://discord.gg/Wb5eNeXVhd",
+      "badge": "Plays offline",
+      "accent": "#db4535",
+      "featured": true,
+      "media": {
+        "hero": "/assets/games/taco-shop/hero.webp",
+        "cover": "/assets/games/taco-shop/cover.webp",
+        "poster": "/assets/games/taco-shop/poster.webp",
+        "icon": "/assets/games/taco-shop/icon.webp",
+        "screenshots": [
+          {
+            "src": "/assets/games/taco-shop/shots/01.webp",
+            "w": 1105,
+            "h": 2400
+          },
+          {
+            "src": "/assets/games/taco-shop/shots/02.webp",
+            "w": 1105,
+            "h": 2400
+          },
+          {
+            "src": "/assets/games/taco-shop/shots/03.webp",
+            "w": 1105,
+            "h": 2400
+          },
+          {
+            "src": "/assets/games/taco-shop/shots/04.webp",
+            "w": 1105,
+            "h": 2400
+          },
+          {
+            "src": "/assets/games/taco-shop/shots/05.webp",
+            "w": 1105,
+            "h": 2400
+          },
+          {
+            "src": "/assets/games/taco-shop/shots/06.webp",
+            "w": 1105,
+            "h": 2400
+          },
+          {
+            "src": "/assets/games/taco-shop/shots/07.webp",
+            "w": 1105,
+            "h": 2400
+          }
+        ]
+      }
     }
   ]
 }
