@@ -70,6 +70,9 @@ for (const [i, g] of (data.games || []).entries()) {
   want((m.screenshots || []).length >= 3, 'fewer than 3 screenshots');
 }
 
+// The home page also carries the games as plain text for search engines and AI assistants.
+if (!errors.length && !(await import('./build-static.mjs')).upToDate()) errors.push('index.html is behind games.json: run node tools/build-static.mjs');
+
 for (const w of warnings) console.warn(`warning: ${w}`);
 for (const e of errors) console.error(`error: ${e}`);
 console.log(errors.length ? `\n${errors.length} error(s). Fix them before pushing.` : `games.json OK: ${ids.size} games.`);

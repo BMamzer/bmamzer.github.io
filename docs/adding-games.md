@@ -25,12 +25,12 @@ This repo is public: never put an unreleased game in `games.json`, in `assets/` 
 2. Write the text by hand in the new entry. The script copies store text as a draft and leaves `tagline` empty.
    Plain English, no em dashes, no invented facts.
 
-3. Check it: `node tools/check-games.mjs`
+3. Put it on the page for search engines too, then check it: `node tools/build-static.mjs && node tools/check-games.mjs`
 
 4. Look at it: run `python3 -m http.server 8765` in the repo and open `http://localhost:8765/` and
    `http://localhost:8765/#my-game` on a phone-sized window too.
 
-5. Commit `games.json` and `assets/games/my-game/` by explicit path and push to `gh-pages`. GitHub Pages publishes
+5. Commit `games.json`, `index.html`, `sitemap-pages.xml` and `assets/games/my-game/` by explicit path and push to `gh-pages`. GitHub Pages publishes
    in about a minute.
 
 ## Fields

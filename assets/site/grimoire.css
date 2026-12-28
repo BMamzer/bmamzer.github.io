@@ -330,6 +330,9 @@ p { margin: 0; }
   gap: 10px;
 }
 
+/* Explore, Wiki and three store icons on one line on a phone. */
+@media (max-width: 480px) { .sg-actions { gap: 8px; } .sg-actions .btn { padding-inline: 13px; letter-spacing: 0.1em; } }
+
 .stage-controls {
   margin-top: clamp(24px, 4vh, 40px);
   display: flex;
@@ -681,6 +684,10 @@ p { margin: 0; }
 .card-sub { font-size: 0.95rem; font-style: italic; color: var(--muted); margin-top: -4px; }
 .card-tagline { font-size: 1.12rem; font-style: italic; color: var(--text); }
 .card-summary { display: none; color: var(--muted); }
+/* Above the title link's ::after, which covers the card. */
+.card-links { position: relative; z-index: 4; display: flex; flex-wrap: wrap; gap: 0 18px; width: fit-content; }
+.card-links a, .footer-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--gold-hi); text-underline-offset: 4px; }
+.card-links a:hover, .footer-links a:hover { color: #fff3cf; }
 
 .runes {
   margin-top: auto;

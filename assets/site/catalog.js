@@ -206,8 +206,9 @@ export function setPageMeta(game, studio) {
   if (meta) meta.content = game ? game.summary : baseDescription;
 }
 
-/** Adds JSON-LD for the studio and its games so search engines understand the page. */
+/** Adds JSON-LD for the studio and its games, unless the page already has it (tools/build-static.mjs writes it into index.html). */
 export function addStructuredData({ studio, games }) {
+  if (document.querySelector('script[type="application/ld+json"]')) return;
   const data = {
     '@context': 'https://schema.org',
     '@graph': [

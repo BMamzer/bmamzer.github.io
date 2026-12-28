@@ -166,6 +166,7 @@ function initStage() {
       <p class="sg-tagline">${esc(game.tagline)}</p>
       <div class="sg-actions">
         <a class="btn btn-primary" href="${game.url}" data-open="${esc(game.id)}">Explore<span class="visually-hidden"> ${esc(game.title)}</span></a>
+        ${game.wiki ? `<a class="btn btn-ghost" href="${esc(game.wiki)}">Wiki<span class="visually-hidden"> for ${esc(game.title)}</span></a>` : ''}
         ${storeIcons(game)}
       </div>`;
   }
@@ -388,6 +389,7 @@ function renderGrid(grid, games) {
         ${g.subtitle ? `<p class="card-sub">${esc(g.subtitle)}</p>` : ''}
         <p class="card-tagline">${esc(g.tagline)}</p>
         <p class="card-summary">${esc(g.summary)}</p>
+        ${g.wiki ? `<p class="card-links"><a href="${esc(g.wiki)}">${esc(g.title)} Wiki</a></p>` : ''}
         <ul class="runes" aria-label="Genres">${g.genres.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
       </div>
     </article>`).join('');
