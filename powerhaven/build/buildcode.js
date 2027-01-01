@@ -1,7 +1,8 @@
 // Build codes in the browser (docs/social-currency.md 5.5): the same reading as Core/Social/Builds.cs in the game.
 // A code is one number in mixed radix written in Crockford's base 32 after "PH": from the lowest digit, a check digit
-// (the rest mod 29), the version (8), the hero (16), per bar slot the skill (4 builders, 2 movement, 16 skills, each
-// with "none") and, when a skill is there, its row picks (27), the vow (4), the unique count (9) and each unique (128).
+// (the rest mod 29), the version (8), the hero (16), per bar slot the skill (4 builders, 2 movement, 16 skills and then
+// builders, each with "none") and, when a skill is there, its row picks (27), the vow (4), the unique count (9) and each
+// unique (128).
 // data.js (tools/buildpage.py) holds the lists in the game's content order.
 (function (root) {
   var ALPHABET = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
@@ -25,7 +26,7 @@
   function slotChoices(data, hero, slot) {
     if (slot === 0) return hero.builders.slice();
     if (slot === 1) return hero.movement && data.skills[hero.movement] ? [hero.movement] : [];
-    return hero.free.slice();
+    return hero.free.concat(hero.builders);
   }
 
   // { build } or { error: 'empty' | 'notacode' | 'typo' | 'newer' | 'unknown' }
